@@ -1,6 +1,6 @@
 context:
   name: pyrecest
-  version: "2.4.3"
+  version: "2.5.0"
   python_min: "3.11"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/FlorianPfaff/pyrecest/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 8b8a38452d80a164887921c95cf1bba9fc47da91c2911e6b0fc6e7fef9b4b8ce
+  sha256: 7a9e978f942a754b8f1d49ad20312d6c2466f6a28d98d8e3381d13324af28885
 
 build:
   noarch: python
